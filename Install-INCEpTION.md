@@ -16,3 +16,12 @@ There is also a way to install stuff via [winget](https://learn.microsoft.com/en
 
 
 ## Linux
+
+What I could do is `apt-get install temurin-25-jdk`, but I'm going to stay with Java 17 for now, since:
+
+```
+$ sudo update-alternatives --list java
+/usr/lib/jvm/java-11-openjdk-amd64/bin/java
+/usr/lib/jvm/java-17-openjdk-amd64/bin/java
+/usr/lib/jvm/java-8-openjdk-amd64/jre/bin/java
+```
