@@ -112,3 +112,6 @@ The following was not intentional! Dang it, not a clean install, then:
 2026-06-11 02:47:16 INFO [SYSTEM] boot - You can now access INCEpTION at http://localhost:8080/
 ```
 
+Very useful piece of info: `java -DrestoreDefaultAdminAccount -jar inception-app-webapp-40.6-standalone.jar` -- when you don't remember the admin passwd...
+
+
